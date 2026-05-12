@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | SMK TKJ Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <!-- Aurora UI + Eldoura UI Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     AURORA BACKGROUND
+     ============================================================ -->
+<div class="aurora-bg" aria-hidden="true">
+  <div class="aurora-blob blob-1"></div>
+  <div class="aurora-blob blob-2"></div>
+  <div class="aurora-blob blob-3"></div>
+  <div class="aurora-blob blob-4"></div>
+</div>
+<div class="aurora-grid" aria-hidden="true"></div>
+
+<!-- ============================================================
+     MAIN WRAPPER
+     ============================================================ -->
+<div class="wrapper">
+
+  <!-- ─── NAVBAR ─── -->
+  <nav>
+    <div class="nav-logo">Nuhshon.</div>
+    <ul class="nav-links">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#projects">Proyek</a></li>
+      <li><a href="#certificates">Sertifikat</a></li>
+      <li><a href="#contact" class="nav-cta">Hubungi Saya</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section id="hero">
+    <div class="hero-inner">
+
+      <!-- Avatar -->
+      <div class="hero-avatar">R</div>
+
+      <!-- Badge Row -->
+      <div class="hero-tag-row">
+        <span class="el-badge el-badge-aurora">✦ SMK TKJ</span>
+        <span class="el-badge el-badge-cyan">🌐 Web Developer</span>
+        <span class="el-badge el-badge-pink">⚡ Network Engineer</span>
+      </div>
+
+      <!-- Nama -->
+      <h1 class="hero-name">
+        Halo, Saya <br>
+        <span class="gradient-text">Nuhshon</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="hero-sub">
+        Siswa SMK Jurusan Teknik Komputer &amp; Jaringan yang passionate dalam pengembangan web modern dan administrasi jaringan komputer.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta">
+        <a href="#projects" class="el-btn el-btn-primary">🚀 Lihat Proyek Saya</a>
+        <a href="#contact"  class="el-btn el-btn-secondary">💬 Hubungi Saya</a>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+       ============================================================ -->
+  <div class="divider"></div>
+  <section id="about">
+    <div class="about-grid fade-up">
+
+      <!-- Visual Card -->
+      <div class="about-visual">
+        <div class="about-card-main el-card el-card-glow">
+          <div class="about-avatar-lg">R</div>
+          <div class="about-name">Nuhshon</div>
+          <div class="about-role">Siswa SMK TKJ · Kelas XI 1</div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem">
+            <span class="el-badge el-badge-aurora" style="font-size:0.7rem">TKJ</span>
+            <span class="el-badge el-badge-cyan"   style="font-size:0.7rem">Web Dev</span>
+            <span class="el-badge el-badge-green"  style="font-size:0.7rem">Networking</span>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num">12+</span>
+              <span class="stat-label">Proyek</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">8</span>
+              <span class="stat-label">Sertifikat</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Tahun</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-floating">
+          <span>🟢</span>
+          <span style="font-size:0.8rem; color: var(--text-secondary)">Tersedia untuk proyek</span>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="about-content">
+        <h2>Passion di <span class="gradient-text">Teknologi &amp; Jaringan</span></h2>
+        <p>
+          Saya adalah siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) yang antusias dalam dunia teknologi. Selama 3 tahun belajar di SMK, saya telah menguasai berbagai skill mulai dari administrasi jaringan hingga pengembangan web modern.
+        </p>
+        <p>
+          Saya percaya bahwa belajar tidak harus menunggu kuliah — setiap hari adalah kesempatan untuk grow dan build sesuatu yang bermakna.
+        </p>
+
+        <ul class="about-list">
+          <li>
+            <span>✓</span>
+            <span>Menguasai konfigurasi router, switch, dan firewall (Cisco, MikroTik)</span>
+          </li>
+          <li>
+            <span>✓</span>
+            <span>Pengembangan web dengan HTML, CSS, JavaScript, dan PHP</span>
+          </li>
+          <li>
+            <span>✓</span>
+            <span>Pengalaman PKL di perusahaan IT selama 6 bulan</span>
+          </li>
+          <li>
+            <span>✓</span>
+            <span>Juara 2 LKS Networking tingkat kabupaten</span>
+          </li>
+        </ul>
+
+        <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1.5rem">
+          <a href="#contact" class="el-btn el-btn-primary">📩 Kontak Saya</a>
+          <a href="#"        class="el-btn el-btn-secondary">📄 Download CV</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+       ============================================================ -->
+  <div class="divider"></div>
+  <section id="skills">
+    <div class="section-header fade-up">
+      <span class="section-eyebrow">✦ Keahlian</span>
+      <h2 class="section-title">Tech Stack &amp; <span class="gradient-text">Kemampuan</span></h2>
+      <p class="section-desc">Berbagai keahlian yang saya pelajari selama di SMK TKJ, dari jaringan hingga pengembangan web.</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Network Engineering -->
+      <div class="el-card skill-card fade-up">
+        <div class="skill-icon" style="background:rgba(14,165,233,0.15); color:#7dd3fc">🌐</div>
+        <div class="skill-title">Network Engineering</div>
+        <div class="skill-desc">Konfigurasi dan administrasi jaringan komputer menggunakan perangkat Cisco dan MikroTik.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:88%; background:linear-gradient(to right,#0ea5e9,#38bdf8)"></div>
+        </div>
+        <div class="skill-level">88% — Mahir</div>
+        <div class="skill-tags">
+          <span class="el-tag">Cisco</span>
+          <span class="el-tag">MikroTik</span>
+          <span class="el-tag">VLAN</span>
+          <span class="el-tag">Firewall</span>
+          <span class="el-tag">VPN</span>
+        </div>
+      </div>
+
+      <!-- Web Development -->
+      <div class="el-card skill-card fade-up">
+        <div class="skill-icon" style="background:rgba(139,92,246,0.15); color:#c4b5fd">💻</div>
+        <div class="skill-title">Web Development</div>
+        <div class="skill-desc">Membangun website responsif dan modern menggunakan teknologi frontend dan backend terkini.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:80%"></div>
+        </div>
+        <div class="skill-level">80% — Menengah</div>
+        <div class="skill-tags">
+          <span class="el-tag">HTML</span>
+          <span class="el-tag">CSS</span>
+          <span class="el-tag">JavaScript</span>
+          <span class="el-tag">PHP</span>
+          <span class="el-tag">MySQL</span>
+        </div>
+      </div>
+
+      <!-- Linux Administration -->
+      <div class="el-card skill-card fade-up">
+        <div class="skill-icon" style="background:rgba(234,179,8,0.15); color:#fde047">🐧</div>
+        <div class="skill-title">Linux Administration</div>
+        <div class="skill-desc">Instalasi, konfigurasi, dan administrasi server berbasis Linux Ubuntu dan Debian.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:75%; background:linear-gradient(to right,#eab308,#facc15)"></div>
+        </div>
+        <div class="skill-level">75% — Menengah</div>
+        <div class="skill-tags">
+          <span class="el-tag">Ubuntu</span>
+          <span class="el-tag">Debian</span>
+          <span class="el-tag">SSH</span>
+          <span class="el-tag">Apache</span>
+          <span class="el-tag">Nginx</span>
+        </div>
+      </div>
+
+      <!-- Network Security -->
+      <div class="el-card skill-card fade-up">
+        <div class="skill-icon" style="background:rgba(236,72,153,0.15); color:#f9a8d4">🔒</div>
+        <div class="skill-title">Network Security</div>
+        <div class="skill-desc">Pemahaman dasar keamanan jaringan, deteksi ancaman, dan implementasi protokol keamanan.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:70%; background:linear-gradient(to right,#ec4899,#f472b6)"></div>
+        </div>
+        <div class="skill-level">70% — Berkembang</div>
+        <div class="skill-tags">
+          <span class="el-tag">ACL</span>
+          <span class="el-tag">IDS/IPS</span>
+          <span class="el-tag">SSL/TLS</span>
+          <span class="el-tag">Wireshark</span>
+        </div>
+      </div>
+
+      <!-- Database Management -->
+      <div class="el-card skill-card fade-up">
+        <div class="skill-icon" style="background:rgba(34,197,94,0.15); color:#86efac">🗄️</div>
+        <div class="skill-title">Database Management</div>
+        <div class="skill-desc">Desain dan manajemen database relasional untuk aplikasi web dan sistem informasi.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:72%; background:linear-gradient(to right,#22c55e,#4ade80)"></div>
+        </div>
+        <div class="skill-level">72% — Menengah</div>
+        <div class="skill-tags">
+          <span class="el-tag">MySQL</span>
+          <span class="el-tag">phpMyAdmin</span>
+          <span class="el-tag">SQL</span>
+          <span class="el-tag">MariaDB</span>
+        </div>
+      </div>
+
+      <!-- Virtualisasi & Cloud -->
+      <div class="el-card skill-card fade-up">
+        <div class="skill-icon" style="background:rgba(6,182,212,0.15); color:#67e8f9">☁️</div>
+        <div class="skill-title">Virtualisasi &amp; Cloud</div>
+        <div class="skill-desc">Penggunaan teknologi virtualisasi untuk lab jaringan dan simulasi infrastruktur IT.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:65%; background:linear-gradient(to right,#06b6d4,#22d3ee)"></div>
+        </div>
+        <div class="skill-level">65% — Berkembang</div>
+        <div class="skill-tags">
+          <span class="el-tag">VirtualBox</span>
+          <span class="el-tag">VMware</span>
+          <span class="el-tag">GNS3</span>
+          <span class="el-tag">Packet Tracer</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+       ============================================================ -->
+  <div class="divider"></div>
+  <section id="projects">
+    <div class="section-header fade-up">
+      <span class="section-eyebrow">✦ Portofolio</span>
+      <h2 class="section-title">Proyek <span class="gradient-text">Unggulan</span></h2>
+      <p class="section-desc">Beberapa proyek yang telah saya kerjakan selama belajar di SMK TKJ.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="el-card project-card fade-up" style="padding:0">
+        <div class="project-thumb p-thumb-1">🏫</div>
+        <div class="project-body">
+          <div class="project-type">
+            <span class="el-badge el-badge-aurora" style="font-size:0.68rem">Web App</span>
+          </div>
+          <div class="project-title">Sistem Informasi Perpustakaan SMK</div>
+          <div class="project-desc">Website manajemen perpustakaan dengan fitur peminjaman buku, katalog online, dan laporan bulanan menggunakan PHP &amp; MySQL.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="el-tag">PHP</span>
+              <span class="el-tag">MySQL</span>
+              <span class="el-tag">Bootstrap</span>
+            </div>
+            <a href="#" class="project-link">↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="el-card project-card fade-up" style="padding:0">
+        <div class="project-thumb p-thumb-2">🌐</div>
+        <div class="project-body">
+          <div class="project-type">
+            <span class="el-badge el-badge-cyan" style="font-size:0.68rem">Jaringan</span>
+          </div>
+          <div class="project-title">Konfigurasi VLAN &amp; Inter-VLAN Routing</div>
+          <div class="project-desc">Implementasi jaringan VLAN untuk lab komputer sekolah dengan konfigurasi switch Cisco Catalyst dan router-on-a-stick.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="el-tag">Cisco</span>
+              <span class="el-tag">VLAN</span>
+              <span class="el-tag">GNS3</span>
+            </div>
+            <a href="#" class="project-link">↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="el-card project-card fade-up" style="padding:0">
+        <div class="project-thumb p-thumb-3">📱</div>
+        <div class="project-body">
+          <div class="project-type">
+            <span class="el-badge el-badge-pink" style="font-size:0.68rem">Frontend</span>
+          </div>
+          <div class="project-title">Landing Page Toko Online Modern</div>
+          <div class="project-desc">Website e-commerce responsif dengan desain modern, animasi CSS, dan tampilan menarik untuk pemasaran produk UMKM lokal.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="el-tag">HTML</span>
+              <span class="el-tag">CSS</span>
+              <span class="el-tag">JS</span>
+            </div>
+            <a href="#" class="project-link">↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="el-card project-card fade-up" style="padding:0">
+        <div class="project-thumb p-thumb-4">🔧</div>
+        <div class="project-body">
+          <div class="project-type">
+            <span class="el-badge el-badge-green" style="font-size:0.68rem">Server</span>
+          </div>
+          <div class="project-title">Web Server Ubuntu dengan Nginx</div>
+          <div class="project-desc">Setup dan konfigurasi web server production-ready di Ubuntu 22.04 dengan Nginx, SSL Let's Encrypt, dan PHP-FPM.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="el-tag">Ubuntu</span>
+              <span class="el-tag">Nginx</span>
+              <span class="el-tag">SSL</span>
+            </div>
+            <a href="#" class="project-link">↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="el-card project-card fade-up" style="padding:0">
+        <div class="project-thumb p-thumb-5">🔐</div>
+        <div class="project-body">
+          <div class="project-type">
+            <span class="el-badge el-badge-pink" style="font-size:0.68rem">Security</span>
+          </div>
+          <div class="project-title">Implementasi Firewall MikroTik</div>
+          <div class="project-desc">Konfigurasi firewall rules, NAT masquerade, dan address list di MikroTik RouterOS untuk keamanan jaringan kantor kecil.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="el-tag">MikroTik</span>
+              <span class="el-tag">Firewall</span>
+              <span class="el-tag">NAT</span>
+            </div>
+            <a href="#" class="project-link">↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="el-card project-card fade-up" style="padding:0">
+        <div class="project-thumb p-thumb-6">📊</div>
+        <div class="project-body">
+          <div class="project-type">
+            <span class="el-badge el-badge-aurora" style="font-size:0.68rem">Full Stack</span>
+          </div>
+          <div class="project-title">Aplikasi Absensi Siswa Digital</div>
+          <div class="project-desc">Sistem absensi berbasis web dengan QR Code scanner, laporan real-time, dan notifikasi ke orang tua melalui WhatsApp API.</div>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="el-tag">PHP</span>
+              <span class="el-tag">QR Code</span>
+              <span class="el-tag">API</span>
+            </div>
+            <a href="#" class="project-link">↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATES SECTION
+       ============================================================ -->
+  <div class="divider"></div>
+  <section id="certificates">
+    <div class="section-header fade-up">
+      <span class="section-eyebrow">✦ Prestasi</span>
+      <h2 class="section-title">Sertifikat &amp; <span class="gradient-text">Penghargaan</span></h2>
+      <p class="section-desc">Pencapaian yang saya raih selama perjalanan belajar di dunia teknologi.</p>
+    </div>
+
+    <div class="cert-grid">
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(255,165,0,0.15)">🏆</div>
+        <div class="cert-org">LKS SMK Kabupaten · 2024</div>
+        <div class="cert-name">Juara 2 Lomba Kompetensi Siswa Bidang IT Network</div>
+        <div class="cert-year">Dinas Pendidikan Kabupaten</div>
+        <span class="el-badge el-badge-aurora" style="font-size:0.68rem; width:fit-content">Prestasi</span>
+      </div>
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(14,165,233,0.15)">📜</div>
+        <div class="cert-org">Cisco Networking Academy · 2023</div>
+        <div class="cert-name">CCNA: Introduction to Networks</div>
+        <div class="cert-year">Cisco Systems, Inc.</div>
+        <span class="el-badge el-badge-cyan" style="font-size:0.68rem; width:fit-content">Sertifikasi</span>
+      </div>
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(139,92,246,0.15)">🎓</div>
+        <div class="cert-org">Google · 2023</div>
+        <div class="cert-name">Google IT Support Professional Certificate</div>
+        <div class="cert-year">Coursera × Google</div>
+        <span class="el-badge el-badge-aurora" style="font-size:0.68rem; width:fit-content">Sertifikasi</span>
+      </div>
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(236,72,153,0.15)">🌐</div>
+        <div class="cert-org">Dicoding Indonesia · 2024</div>
+        <div class="cert-name">Belajar Dasar Pemrograman Web</div>
+        <div class="cert-year">Dicoding Academy</div>
+        <span class="el-badge el-badge-pink" style="font-size:0.68rem; width:fit-content">Kursus</span>
+      </div>
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(34,197,94,0.15)">🔧</div>
+        <div class="cert-org">MikroTik · 2024</div>
+        <div class="cert-name">MikroTik Certified Network Associate (MTCNA)</div>
+        <div class="cert-year">MikroTik</div>
+        <span class="el-badge el-badge-green" style="font-size:0.68rem; width:fit-content">Sertifikasi</span>
+      </div>
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(6,182,212,0.15)">⭐</div>
+        <div class="cert-org">Sekolah · 2023 &amp; 2024</div>
+        <div class="cert-name">Siswa Berprestasi Jurusan TKJ 2 Tahun Berturut-turut</div>
+        <div class="cert-year">SMK Negeri / Swasta</div>
+        <span class="el-badge el-badge-cyan" style="font-size:0.68rem; width:fit-content">Prestasi</span>
+      </div>
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(168,85,247,0.15)">🛡️</div>
+        <div class="cert-org">Kominfo · 2024</div>
+        <div class="cert-name">Digital Talent Scholarship — Junior Network Administrator</div>
+        <div class="cert-year">Kementerian Kominfo RI</div>
+        <span class="el-badge el-badge-aurora" style="font-size:0.68rem; width:fit-content">Beasiswa</span>
+      </div>
+
+      <div class="el-card cert-card fade-up">
+        <div class="cert-icon" style="background:rgba(249,115,22,0.15)">💼</div>
+        <div class="cert-org">PKL · 2023</div>
+        <div class="cert-name">Sertifikat Praktik Kerja Lapangan — PT. XYZ Technology</div>
+        <div class="cert-year">Perusahaan IT Lokal</div>
+        <span class="el-badge el-badge-pink" style="font-size:0.68rem; width:fit-content">Pengalaman</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <div class="divider"></div>
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-grid fade-up">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <span class="section-eyebrow">✦ Kontak</span>
+          <h2>Mari <span class="gradient-text">Terhubung</span> Bersama</h2>
+          <p>
+            Tertarik untuk berkolaborasi, punya pertanyaan, atau sekadar ingin ngobrol soal teknologi? Saya selalu terbuka untuk diskusi dan peluang baru!
+          </p>
+          <div class="contact-links">
+            <a href="mailto:rizky@email.com" class="contact-link-item">
+              <div class="contact-link-icon" style="background:rgba(139,92,246,0.15); font-size:1.1rem">📧</div>
+              <div>
+                <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.1rem">Email</div>
+                <div style="font-weight:500">nuhshonalkhoir@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://wa.me/6281234567890" class="contact-link-item">
+              <div class="contact-link-icon" style="background:rgba(34,197,94,0.15); font-size:1.1rem">📱</div>
+              <div>
+                <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.1rem">WhatsApp</div>
+                <div style="font-weight:500">+62 831-3969-0161</div>
+              </div>
+            </a>
+            <a href="https://github.com/rizkydev" class="contact-link-item">
+              <div class="contact-link-icon" style="background:rgba(255,255,255,0.08); font-size:1.1rem">🐙</div>
+              <div>
+                <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.1rem">GitHub</div>
+                <div style="font-weight:500">nuhshonalkhoir-cmyk/testing.host</div>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/rizkydev" class="contact-link-item">
+              <div class="contact-link-icon" style="background:rgba(14,165,233,0.15); font-size:1.1rem">💼</div>
+              <div>
+                <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.1rem">LinkedIn</div>
+                <div style="font-weight:500">nuhshon</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="el-card el-card-glow">
+          <h3 style="font-family:var(--font-display); font-size:1.15rem; font-weight:700; margin-bottom:1.5rem">
+            Kirim Pesan 📩
+          </h3>
+          <div class="el-form">
+            <div class="el-field">
+              <label class="el-label">Nama Lengkap</label>
+              <input type="text" class="el-input" data-field="name" placeholder="Masukkan nama Anda">
+            </div>
+            <div class="el-field">
+              <label class="el-label">Email</label>
+              <input type="email" class="el-input" data-field="email" placeholder="email@example.com">
+            </div>
+            <div class="el-field">
+              <label class="el-label">Subjek</label>
+              <input type="text" class="el-input" data-field="subject" placeholder="Tentang apa?">
+            </div>
+            <div class="el-field">
+              <label class="el-label">Pesan</label>
+              <textarea class="el-textarea" data-field="message" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+            </div>
+            <button class="el-btn el-btn-primary send-btn"
+                    style="width:100%; justify-content:center; margin-top:0.25rem"
+                    onclick="sendMessage()">
+              🚀 Kirim Pesan
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Nuhshon.</div>
+      <ul class="footer-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <div style="font-size:0.78rem; color:var(--text-muted)">
+         · SMK TKJ · Dibuat dengan ❤️ &amp; Aurora UI
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /.wrapper -->
+
+<!-- Toast Notification -->
+<div class="el-toast" id="toast">
+  <span>✅</span>
+  <span>Pesan berhasil terkirim!</span>
+</div>
+
+<!-- Script JS (load terakhir agar DOM sudah siap) -->
+<script src="script.js"></script>
+
+</body>
+</html>
